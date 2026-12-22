@@ -74,3 +74,6 @@ Proyek ini mengevaluasi pengaruh pemilihan **backbone Transformer pretrained** d
 - [`Studio3_FineTuning_SmSA_Notebook.pdf`](./Studio3_FineTuning_SmSA_Notebook.pdf) — Ekspor PDF dari notebook setelah run penuh.
 - [`Presentasi_Studio3_Kelompok_Kulkas_LG_2_Pintu.pdf`](./Presentasi_Studio3_Kelompok_Kulkas_LG_2_Pintu.pdf) — Slide presentasi Studio Proyek 3.
 - [`Laporan_Singkat_Studio3_Kelompok_Kulkas_LG_2_Pintu.pdf`](./Laporan_Singkat_Studio3_Kelompok_Kulkas_LG_2_Pintu.pdf) — Laporan singkat hasil eksperimen.
+- [`hasil/hasil_smsa_06f905.csv`](./hasil/hasil_smsa_06f905.csv) — Log metrik mentah dari seluruh 27 run (3 backbone × 3 strategi × 3 seed).
+- [`hasil/rekap_agregat_smsa_06f905.csv`](./hasil/rekap_agregat_smsa_06f905.csv) — Rekap agregat (`mean` dan `std`) per kombinasi backbone × strategi.
+- [`hasil/grafik_smsa_06f905.png`](./hasil/grafik_smsa_06f905.png) — Grafik perbandingan F1 makro, latensi inferensi, dan waktu pelatihan.
